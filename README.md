@@ -4,7 +4,7 @@ Tracks which games [StoreExtract](https://github.com/DrRetroMod/StoreExtract) ca
 
 ## Progress
 
-Up to date with **StoreExtract 0.0.5**. Tracking **125 games**.
+Up to date with **StoreExtract 0.0.6**. Tracking **125 games**.
 
 | | | | |
 |---|---|---:|---:|
