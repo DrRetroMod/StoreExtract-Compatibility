@@ -1,0 +1,27 @@
+{
+  "id": "port-extreme-rise-of-the-triad",
+  "notes": "",
+  "title": "Extreme Rise of the Triad",
+  "group": "Rise of the Triad",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Taradino",
+      "rottexpr"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Expansion",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "port-descent-ii",
+  "notes": "",
+  "title": "Descent II",
+  "group": "Descent",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "DXX-Rebirth (D2X)"
+    ]
+  },
+  "releases": [
+    {
+      "label": "v1.2 (GOG)",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 10,
+      "expected_bios": 0
+    },
+    {
+      "label": "Vertigo Series",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 7,
+      "expected_bios": 0
+    },
+    {
+      "label": "Extra missions",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 4,
+      "expected_bios": 0
+    },
+    {
+      "label": "Movies",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 4,
+      "expected_bios": 0
+    }
+  ]
+}

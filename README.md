@@ -4,13 +4,13 @@ Tracks which games [StoreExtract](https://github.com/DrRetroMod/StoreExtract) ca
 
 ## Progress
 
-Up to date with **StoreExtract 0.0.4**. Tracking **121 games**.
+Up to date with **StoreExtract 0.0.5**. Tracking **125 games**.
 
 | | | | |
 |---|---|---:|---:|
-| **Has a module or port data** | `███████████████░░░░░` | 88 of 120 | 73% |
-| **Tested on a real copy** | `█░░░░░░░░░░░░░░░░░░░` | 6 of 88 | 7% |
-| **Releases tested** (regions and revisions) | `█░░░░░░░░░░░░░░░░░░░` | 6 of 142 | 4% |
+| **Has a module or port data** | `███████████████░░░░░` | 92 of 124 | 74% |
+| **Tested on a real copy** | `█░░░░░░░░░░░░░░░░░░░` | 6 of 92 | 7% |
+| **Releases tested** (regions and revisions) | `█░░░░░░░░░░░░░░░░░░░` | 6 of 151 | 4% |
 
 
 ## What the columns mean
@@ -104,6 +104,8 @@ The original data files that source ports need (IWADs, GRPs, PAKs...), found in 
 | [BLOOD: 1.1](games/port-blood-1-1.json) | EDuke32, NBlood, Raze | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [BLOOD: Cryptic Passage](games/port-blood-cryptic-passage.json) | EDuke32, NBlood, Raze | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [BLOOD: One Unit Whole Blood](games/port-blood-one-unit-whole-blood.json) | EDuke32, NBlood, Raze | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
+| [Descent](games/port-descent.json) | DXX-Rebirth (D1X) | ⬜ Not yet | — | — | ⬜ v1.5 (GOG) · Chaos mission | 0.0.4 |
+| [Descent II](games/port-descent-ii.json) | DXX-Rebirth (D2X) | ⬜ Not yet | — | — | ⬜ v1.2 (GOG) · Vertigo Series · Extra missions · Movies | 0.0.4 |
 | [Doom](games/port-doom.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ v1.1 · v1.2 · v1.666 · v1.8 · v1.9 · KEX | 0.0.4 |
 | [Doom - Legacy of Rust](games/port-doom-legacy-of-rust.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Doom 64](games/port-doom-64.json) | Doom64EX+, GZDoom | ⬜ Not yet | — | — | ⬜ 2020 | 0.0.4 |
@@ -117,6 +119,7 @@ The original data files that source ports need (IWADs, GRPs, PAKs...), found in 
 | [Duke!ZONE II](games/port-duke-zone-ii.json) | EDuke32, Raze | ⬜ Not yet | — | — | ⬜ 1.3D · Original | 0.0.4 |
 | [Duke: Nuclear Winter](games/port-duke-nuclear-winter.json) | EDuke32, Raze | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Exhumed](games/port-exhumed.json) | PCExhumed, Raze | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
+| [Extreme Rise of the Triad](games/port-extreme-rise-of-the-triad.json) | Taradino, rottexpr | ⬜ Not yet | — | — | ⬜ Expansion | 0.0.4 |
 | [Final Doom - Evilution](games/port-final-doom-evilution.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original · id Anthology · KEX · Unity | 0.0.4 |
 | [Final Doom - The Plutonia Experiment](games/port-final-doom-the-plutonia-experiment.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original · id Anthology · KEX · Unity | 0.0.4 |
 | [Heretic](games/port-heretic.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original · v1.2 · KEX | 0.0.4 |
@@ -139,6 +142,7 @@ The original data files that source ports need (IWADs, GRPs, PAKs...), found in 
 | [Quake Mission Pack 4: Dimension of the Machine](games/port-quake-mission-pack-4-dimension-of-the-machine.json) | Ironwail, QuakeSpasm, QuakeSpasm-Spiked, vkQuake | ⬜ Not yet | — | — | ⬜ 2021 re-release | 0.0.4 |
 | [Redneck Rampage](games/port-redneck-rampage.json) | Raze, Rednukem | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Redneck Rampage Rides Again](games/port-redneck-rampage-rides-again.json) | Raze, Rednukem | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
+| [Rise of the Triad: Dark War](games/port-rise-of-the-triad-dark-war.json) | Taradino, rottexpr | ⬜ Not yet | — | — | ⬜ GOG · Battle levels | 0.0.4 |
 | [Shadow Warrior](games/port-shadow-warrior.json) | Raze, VoidSW (EDuke32) | ⬜ Not yet | — | — | ⬜ Original · Europe · UK · Censored | 0.0.4 |
 | [Shadow Warrior: Twin Dragon](games/port-shadow-warrior-twin-dragon.json) | Raze, VoidSW (EDuke32) | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Shadow Warrior: Wanton Destruction](games/port-shadow-warrior-wanton-destruction.json) | Raze, VoidSW (EDuke32) | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |

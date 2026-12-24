@@ -1,10 +1,10 @@
 {
-  "storeextract": "v0.0.4",
+  "storeextract": "v0.0.5",
   "counts": {
-    "games": 121,
+    "games": 125,
     "code": {
       "module": 37,
-      "ports": 51,
+      "ports": 55,
       "partial": 0,
       "generic": 32,
       "needs-work": 0,
@@ -15,7 +15,7 @@
       "verified": 5,
       "partial": 1,
       "broken": 0,
-      "untested": 114
+      "untested": 118
     }
   },
   "games": [
@@ -467,6 +467,72 @@
       "tested": "untested",
       "since": null,
       "releases": []
+    },
+    {
+      "id": "port-descent",
+      "title": "Descent",
+      "group": "Descent",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "v1.5 (GOG)",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Chaos mission",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-descent-ii",
+      "title": "Descent II",
+      "group": "Descent",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "v1.2 (GOG)",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Vertigo Series",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Extra missions",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Movies",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
     },
     {
       "id": "dino-land-pc",
@@ -960,6 +1026,25 @@
       "releases": [
         {
           "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-extreme-rise-of-the-triad",
+      "title": "Extreme Rise of the Triad",
+      "group": "Rise of the Triad",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Expansion",
           "ids": [],
           "result": "untested",
           "found": null,
@@ -1892,6 +1977,32 @@
       "tested": "untested",
       "since": null,
       "releases": []
+    },
+    {
+      "id": "port-rise-of-the-triad-dark-war",
+      "title": "Rise of the Triad: Dark War",
+      "group": "Rise of the Triad",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "GOG",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Battle levels",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
     },
     {
       "id": "river-city-girls-zero-pc",

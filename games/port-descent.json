@@ -1,0 +1,34 @@
+{
+  "id": "port-descent",
+  "notes": "",
+  "title": "Descent",
+  "group": "Descent",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "DXX-Rebirth (D1X)"
+    ]
+  },
+  "releases": [
+    {
+      "label": "v1.5 (GOG)",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    },
+    {
+      "label": "Chaos mission",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    }
+  ]
+}

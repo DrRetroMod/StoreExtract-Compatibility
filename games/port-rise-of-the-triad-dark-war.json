@@ -1,0 +1,35 @@
+{
+  "id": "port-rise-of-the-triad-dark-war",
+  "notes": "",
+  "title": "Rise of the Triad: Dark War",
+  "group": "Rise of the Triad",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Taradino",
+      "rottexpr"
+    ]
+  },
+  "releases": [
+    {
+      "label": "GOG",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 3,
+      "expected_bios": 0
+    },
+    {
+      "label": "Battle levels",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}
