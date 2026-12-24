@@ -1,0 +1,32 @@
+{
+  "id": "snk-vs-capcom-motm",
+  "notes": "",
+  "title": "SNK VS. CAPCOM: THE MATCH OF THE MILLENNIUM",
+  "group": "SNK",
+  "platform": "Steam",
+  "code": {
+    "status": "supported",
+    "module": "snk-vs-capcom-motm.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "verified",
+      "reports": [
+        {
+          "date": "2026-12-18",
+          "romextract": "v0.0.5",
+          "result": "verified",
+          "tester": "DrRetroMod",
+          "found": "1/1",
+          "notes": ""
+        }
+      ],
+      "expected_roms": 1,
+      "expected_bios": 1
+    }
+  ]
+}

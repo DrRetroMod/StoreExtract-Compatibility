@@ -1,0 +1,35 @@
+{
+  "id": "port-duke-it-out-in-d-c",
+  "notes": "",
+  "title": "Duke it out in D.C.",
+  "group": "Duke Nukem 3D",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "EDuke32",
+      "Raze"
+    ]
+  },
+  "releases": [
+    {
+      "label": "1.3D",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "port-strife-veteran-edition",
+  "notes": "",
+  "title": "Strife - Veteran Edition",
+  "group": "Strife",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Chocolate Strife",
+      "GZDoom",
+      "Rogue Engine",
+      "UZDoom"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 3,
+      "expected_bios": 0
+    },
+    {
+      "label": "v1.1",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 3,
+      "expected_bios": 0
+    },
+    {
+      "label": "v1.2",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 3,
+      "expected_bios": 0
+    }
+  ]
+}

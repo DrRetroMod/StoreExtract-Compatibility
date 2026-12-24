@@ -1,0 +1,23 @@
+{
+  "id": "mega-man-battle-network-lc1",
+  "notes": "",
+  "title": "Mega Man Battle Network Legacy Collection Vol. 1",
+  "group": "Capcom",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "mega-man-battle-network-lc1.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 8,
+      "expected_bios": 0
+    }
+  ]
+}

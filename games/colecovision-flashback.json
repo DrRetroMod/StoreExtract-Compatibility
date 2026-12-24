@@ -1,0 +1,49 @@
+{
+  "id": "colecovision-flashback",
+  "notes": "",
+  "title": "ColecoVision Flashback",
+  "group": "Coleco",
+  "platform": "Steam",
+  "code": {
+    "status": "supported",
+    "module": "colecovision_flashback.py",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Installer (CV40-121514.exe)",
+      "ids": [],
+      "result": "verified",
+      "reports": [
+        {
+          "date": "2026-12-18",
+          "romextract": "v0.0.5",
+          "result": "verified",
+          "tester": "DrRetroMod",
+          "found": "40/40 + BIOS",
+          "notes": "Scanned from the installer, CV40-121514.exe."
+        },
+        {
+          "date": "2026-12-18",
+          "romextract": "v0.0.10",
+          "result": "verified",
+          "tester": "DrRetroMod",
+          "found": "40/40 + BIOS",
+          "notes": "39 verified; Ms. Space Fury is kept as unverified."
+        }
+      ],
+      "expected_roms": 40,
+      "expected_bios": 1
+    },
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "notes": "",
+      "expected_roms": 40,
+      "expected_bios": 1
+    }
+  ]
+}

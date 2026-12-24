@@ -1,0 +1,28 @@
+{
+  "id": "port-blood-1-1",
+  "notes": "",
+  "title": "BLOOD: 1.1",
+  "group": "Blood",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "EDuke32",
+      "NBlood",
+      "Raze"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

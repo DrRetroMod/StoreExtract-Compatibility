@@ -1,0 +1,49 @@
+{
+  "id": "port-hexen-beyond-heretic",
+  "notes": "",
+  "title": "Hexen - Beyond Heretic",
+  "group": "Heretic / Hexen",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Chocolate Doom",
+      "Crispy Doom",
+      "DSDA-Doom",
+      "Eternity Engine",
+      "GZDoom",
+      "Nugget Doom",
+      "UZDoom",
+      "Woof!"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "v1.1",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "KEX",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 5,
+      "expected_bios": 0
+    }
+  ]
+}

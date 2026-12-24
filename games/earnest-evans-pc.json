@@ -1,0 +1,13 @@
+{
+  "id": "earnest-evans-pc",
+  "title": "Earnest Evans",
+  "platform": "PC",
+  "notes": "Most releases like this ship the ROM as a plain file.",
+  "code": {
+    "status": "generic",
+    "module": null,
+    "since": null,
+    "needs": []
+  },
+  "releases": []
+}

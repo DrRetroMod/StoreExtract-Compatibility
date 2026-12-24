@@ -1,0 +1,23 @@
+{
+  "id": "sega-genesis-classics-steam",
+  "notes": "",
+  "title": "SEGA Mega Drive & Genesis Classics (Steam)",
+  "group": "SEGA",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "sega-genesis-classics-steam.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 0,
+      "expected_bios": 0
+    }
+  ]
+}

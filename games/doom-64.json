@@ -1,0 +1,23 @@
+{
+  "id": "doom-64",
+  "notes": "Native remaster.",
+  "title": "DOOM 64",
+  "group": "id Software",
+  "platform": "Epic Games (Nightdive remaster)",
+  "code": {
+    "status": "not-a-rom",
+    "module": "doom-64.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Epic Games (Nightdive remaster)",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 0,
+      "expected_bios": 0
+    }
+  ]
+}

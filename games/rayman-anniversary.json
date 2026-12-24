@@ -1,0 +1,23 @@
+{
+  "id": "rayman-anniversary",
+  "notes": "",
+  "title": "Rayman 30th Anniversary Edition",
+  "group": "Ubisoft",
+  "platform": "Steam / consoles",
+  "code": {
+    "status": "untested",
+    "module": "rayman-anniversary.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / consoles",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 3,
+      "expected_bios": 2
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "port-spear-of-destiny-mission-2-return-to-danger",
+  "notes": "",
+  "title": "Spear of Destiny Mission 2 - Return to Danger",
+  "group": "Wolfenstein 3D / Spear of Destiny",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "ECWolf",
+      "Wolf4SDL"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

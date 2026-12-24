@@ -1,0 +1,23 @@
+{
+  "id": "ren-and-stimpy",
+  "notes": "",
+  "title": "The Ren & Stimpy Show: Classic Collection",
+  "group": "Other",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "ren-and-stimpy.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 7,
+      "expected_bios": 0
+    }
+  ]
+}

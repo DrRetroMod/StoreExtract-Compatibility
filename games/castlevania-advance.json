@@ -1,0 +1,23 @@
+{
+  "id": "castlevania-advance",
+  "notes": "",
+  "title": "Castlevania Advance Collection",
+  "group": "Konami",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "castlevania-advance.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 12,
+      "expected_bios": 0
+    }
+  ]
+}

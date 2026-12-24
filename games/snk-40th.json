@@ -1,0 +1,32 @@
+{
+  "id": "snk-40th",
+  "notes": "",
+  "title": "SNK 40th Anniversary Collection",
+  "group": "SNK",
+  "platform": "PC (Steam / Amazon Prime Gaming)",
+  "code": {
+    "status": "supported",
+    "module": "snk-40th.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "PC (Steam / Amazon Prime Gaming)",
+      "ids": [],
+      "result": "verified",
+      "reports": [
+        {
+          "date": "2026-12-18",
+          "romextract": "v0.0.5",
+          "result": "verified",
+          "tester": "DrRetroMod",
+          "found": "18/18",
+          "notes": "NES ports only; arcade games aren't covered."
+        }
+      ],
+      "expected_roms": 18,
+      "expected_bios": 0
+    }
+  ]
+}

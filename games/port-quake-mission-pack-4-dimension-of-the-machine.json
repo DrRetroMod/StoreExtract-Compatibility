@@ -1,0 +1,29 @@
+{
+  "id": "port-quake-mission-pack-4-dimension-of-the-machine",
+  "notes": "",
+  "title": "Quake Mission Pack 4: Dimension of the Machine",
+  "group": "Quake",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Ironwail",
+      "QuakeSpasm",
+      "QuakeSpasm-Spiked",
+      "vkQuake"
+    ]
+  },
+  "releases": [
+    {
+      "label": "2021 re-release",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "mega-man-x-legacy-collection",
+  "notes": "",
+  "title": "Mega Man X Legacy Collection",
+  "group": "Capcom",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "mega-man-x-legacy-collection.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 6,
+      "expected_bios": 0
+    }
+  ]
+}

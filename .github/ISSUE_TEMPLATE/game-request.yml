@@ -1,0 +1,27 @@
+name: Game request
+description: Suggest a store game that has ROMs or source port data inside it.
+title: "[Game] "
+labels: ["game request"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game / collection
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform and format
+      placeholder: Steam, Epic, GOG, a source port IWAD…
+    validations:
+      required: true
+  - type: textarea
+    id: inside
+    attributes:
+      label: Which games are inside it?
+  - type: textarea
+    id: notes
+    attributes:
+      label: What you know about where the ROMs are stored
+      description: Links to existing research or tools help. Never attach ROMs or game files.

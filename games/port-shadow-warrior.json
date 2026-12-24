@@ -1,0 +1,51 @@
+{
+  "id": "port-shadow-warrior",
+  "notes": "",
+  "title": "Shadow Warrior",
+  "group": "Shadow Warrior",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Raze",
+      "VoidSW (EDuke32)"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "Europe",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "UK",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "Censored",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

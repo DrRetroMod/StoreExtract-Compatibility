@@ -1,0 +1,23 @@
+{
+  "id": "mega-man-battle-network-lc2",
+  "notes": "",
+  "title": "Mega Man Battle Network Legacy Collection Vol. 2",
+  "group": "Capcom",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "mega-man-battle-network-lc2.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 12,
+      "expected_bios": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "port-heretic-shadow-of-the-serpent-riders",
+  "notes": "",
+  "title": "Heretic - Shadow of the Serpent Riders",
+  "group": "Heretic / Hexen",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Chocolate Doom",
+      "Crispy Doom",
+      "DSDA-Doom",
+      "Eternity Engine",
+      "GZDoom",
+      "Nugget Doom",
+      "UZDoom",
+      "Woof!"
+    ]
+  },
+  "releases": [
+    {
+      "label": "v1.3",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

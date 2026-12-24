@@ -1,0 +1,35 @@
+{
+  "id": "port-duke-nukem-3d-atomic-edition",
+  "notes": "",
+  "title": "Duke Nukem 3D: Atomic Edition",
+  "group": "Duke Nukem 3D",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "EDuke32",
+      "Raze"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "WT",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

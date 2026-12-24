@@ -1,0 +1,13 @@
+{
+  "id": "mediakite-releases-pc",
+  "title": "MediaKite releases",
+  "platform": "PC",
+  "notes": "",
+  "code": {
+    "status": "generic",
+    "module": null,
+    "since": null,
+    "needs": []
+  },
+  "releases": []
+}

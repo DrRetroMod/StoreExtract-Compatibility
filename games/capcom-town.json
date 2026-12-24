@@ -1,0 +1,23 @@
+{
+  "id": "capcom-town",
+  "notes": "",
+  "title": "Capcom Town",
+  "group": "Capcom",
+  "platform": "Steam / web",
+  "code": {
+    "status": "untested",
+    "module": "capcom-town.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / web",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 43,
+      "expected_bios": 0
+    }
+  ]
+}

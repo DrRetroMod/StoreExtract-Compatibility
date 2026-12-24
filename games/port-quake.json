@@ -1,0 +1,45 @@
+{
+  "id": "port-quake",
+  "notes": "",
+  "title": "Quake",
+  "group": "Quake",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Ironwail",
+      "QuakeSpasm",
+      "QuakeSpasm-Spiked",
+      "vkQuake"
+    ]
+  },
+  "releases": [
+    {
+      "label": "v1.01",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "v1.06",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "2021 re-release",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

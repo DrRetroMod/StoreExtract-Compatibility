@@ -1,0 +1,23 @@
+{
+  "id": "rugrats-retro-rewind",
+  "notes": "",
+  "title": "Rugrats: Retro Rewind Collection",
+  "group": "Other",
+  "platform": "Steam / Switch",
+  "code": {
+    "status": "untested",
+    "module": "rugrats-retro-rewind.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / Switch",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 5,
+      "expected_bios": 0
+    }
+  ]
+}

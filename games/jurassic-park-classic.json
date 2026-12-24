@@ -1,0 +1,23 @@
+{
+  "id": "jurassic-park-classic",
+  "notes": "",
+  "title": "Jurassic Park Classic Games Collection",
+  "group": "Other",
+  "platform": "Steam / Switch",
+  "code": {
+    "status": "untested",
+    "module": "jurassic-park-classic.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / Switch",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 7,
+      "expected_bios": 0
+    }
+  ]
+}

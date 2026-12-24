@@ -1,0 +1,23 @@
+{
+  "id": "super-bomberman-collection",
+  "notes": "",
+  "title": "Super Bomberman Collection",
+  "group": "Konami",
+  "platform": "Steam / Switch",
+  "code": {
+    "status": "untested",
+    "module": "super-bomberman-collection.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / Switch",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 12,
+      "expected_bios": 0
+    }
+  ]
+}

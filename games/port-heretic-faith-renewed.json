@@ -1,0 +1,33 @@
+{
+  "id": "port-heretic-faith-renewed",
+  "notes": "",
+  "title": "Heretic - Faith Renewed",
+  "group": "Heretic / Hexen",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Chocolate Doom",
+      "Crispy Doom",
+      "DSDA-Doom",
+      "Eternity Engine",
+      "GZDoom",
+      "Nugget Doom",
+      "UZDoom",
+      "Woof!"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

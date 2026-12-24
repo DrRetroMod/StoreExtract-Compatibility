@@ -1,0 +1,2444 @@
+{
+  "storeextract": "v0.0.4",
+  "counts": {
+    "games": 121,
+    "code": {
+      "module": 37,
+      "ports": 51,
+      "partial": 0,
+      "generic": 32,
+      "needs-work": 0,
+      "none": 0,
+      "not-a-rom": 1
+    },
+    "tested": {
+      "verified": 5,
+      "partial": 1,
+      "broken": 0,
+      "untested": 114
+    }
+  },
+  "games": [
+    {
+      "id": "colecovision-flashback",
+      "title": "ColecoVision Flashback",
+      "group": "Coleco",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "supported",
+      "tested": "verified",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Installer (CV40-121514.exe)",
+          "ids": [],
+          "result": "verified",
+          "found": "40/40 + BIOS",
+          "last_tested": "RomExtract 0.0.10"
+        },
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "ngpc-selection-1",
+      "title": "NEOGEO POCKET COLOR SELECTION Vol. 1",
+      "group": "SNK",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "supported",
+      "tested": "verified",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "verified",
+          "found": "12/12 + 2 BIOS",
+          "last_tested": "RomExtract 0.0.5"
+        }
+      ]
+    },
+    {
+      "id": "ngpc-selection-2",
+      "title": "NEOGEO POCKET COLOR SELECTION Vol. 2",
+      "group": "SNK",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "supported",
+      "tested": "verified",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "verified",
+          "found": "15/15 + 2 BIOS",
+          "last_tested": "RomExtract 0.0.5"
+        }
+      ]
+    },
+    {
+      "id": "snk-40th",
+      "title": "SNK 40th Anniversary Collection",
+      "group": "SNK",
+      "platform": "PC (Steam / Amazon Prime Gaming)",
+      "code": "module",
+      "module_status": "supported",
+      "tested": "verified",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "PC (Steam / Amazon Prime Gaming)",
+          "ids": [],
+          "result": "verified",
+          "found": "18/18",
+          "last_tested": "RomExtract 0.0.5"
+        }
+      ]
+    },
+    {
+      "id": "snk-vs-capcom-motm",
+      "title": "SNK VS. CAPCOM: THE MATCH OF THE MILLENNIUM",
+      "group": "SNK",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "supported",
+      "tested": "verified",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "verified",
+          "found": "1/1",
+          "last_tested": "RomExtract 0.0.5"
+        }
+      ]
+    },
+    {
+      "id": "disney-classic-games",
+      "title": "Disney Classic Games Collection (incl. Jungle Book DLC)",
+      "group": "Disney",
+      "platform": "Nintendo Switch (also Steam/GOG)",
+      "code": "module",
+      "module_status": "supported",
+      "tested": "partial",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Nintendo Switch",
+          "ids": [],
+          "result": "partial",
+          "found": "10/11",
+          "last_tested": "RomExtract 0.0.5"
+        },
+        {
+          "label": "Steam / GOG",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "boy-and-his-blob-retro",
+      "title": "A Boy and His Blob: Retro Collection",
+      "group": "Ziggurat",
+      "platform": "Steam / Switch",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / Switch",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "abarenbou-tengu-and-zombie-nation-pc",
+      "title": "Abarenbou Tengu & Zombie Nation",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "astebros-pc",
+      "title": "Astebros",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "atari-game-vault-pc",
+      "title": "Atari Game Vault",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "atari-vault",
+      "title": "Atari Vault",
+      "group": "Atari",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "blizzard-arcade-collection",
+      "title": "Blizzard Arcade Collection",
+      "group": "Blizzard",
+      "platform": "Battle.net",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Battle.net",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-blood-1-0",
+      "title": "BLOOD: 1.0",
+      "group": "Blood",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-blood-1-1",
+      "title": "BLOOD: 1.1",
+      "group": "Blood",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-blood-cryptic-passage",
+      "title": "BLOOD: Cryptic Passage",
+      "group": "Blood",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-blood-one-unit-whole-blood",
+      "title": "BLOOD: One Unit Whole Blood",
+      "group": "Blood",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "bubsy-two-fur",
+      "title": "Bubsy Two-Fur",
+      "group": "Atari",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "bubsy-purrfect-collection",
+      "title": "Bubsy: The Purrfect Collection",
+      "group": "Atari",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "capcom-town",
+      "title": "Capcom Town",
+      "group": "Capcom",
+      "platform": "Steam / web",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / web",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "castlevania-advance",
+      "title": "Castlevania Advance Collection",
+      "group": "Konami",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "castlevania-anniversary",
+      "title": "Castlevania Anniversary Collection",
+      "group": "Konami",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "clock-tower-rewind-pc",
+      "title": "Clock Tower: Rewind",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "saga-collection",
+      "title": "COLLECTION of SaGa FINAL FANTASY LEGEND",
+      "group": "Square Enix",
+      "platform": "Steam / Switch",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / Switch",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "contra-anniversary",
+      "title": "Contra Anniversary Collection",
+      "group": "Konami",
+      "platform": "Steam / GOG",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / GOG",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "demons-of-asteborg-pc",
+      "title": "Demons of Asteborg",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "dino-land-pc",
+      "title": "Dino Land",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "port-doom",
+      "title": "Doom",
+      "group": "Doom",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "v1.1",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.2",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.666",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.8",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.9",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-doom-legacy-of-rust",
+      "title": "Doom - Legacy of Rust",
+      "group": "Doom",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "doom-64",
+      "title": "DOOM 64",
+      "group": "id Software",
+      "platform": "Epic Games (Nightdive remaster)",
+      "code": "not-a-rom",
+      "module_status": "not-a-rom",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Epic Games (Nightdive remaster)",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-doom-64",
+      "title": "Doom 64",
+      "group": "Doom 64",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "2020",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-doom-ii-hell-on-earth",
+      "title": "Doom II - Hell on Earth",
+      "group": "Doom",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Bethesda.net",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "BFG Edition",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Unity",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Unity, Update - September 3",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.666",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.666, German",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.7",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.7a",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.8",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.8, French",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.9",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Unity (Update - September 3)",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.666 (German)",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.8 (French)",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-doom-ii-no-rest-for-the-living",
+      "title": "Doom II - No Rest for the Living",
+      "group": "Doom",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "BFG Edition",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Unity",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Unity, Update - September 3",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Unity (Update - September 3)",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "dorke-and-ymp-pc",
+      "title": "Dorke and Ymp",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "double-dragon-advance-pc",
+      "title": "Double Dragon Advance",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "port-duke-caribbean-life-s-a-beach",
+      "title": "Duke Caribbean: Life's a Beach",
+      "group": "Duke Nukem 3D",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "1.3",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-duke-it-out-in-d-c",
+      "title": "Duke it out in D.C.",
+      "group": "Duke Nukem 3D",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "1.3D",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-duke-nukem-3d",
+      "title": "Duke Nukem 3D",
+      "group": "Duke Nukem 3D",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-duke-nukem-3d-atomic-edition",
+      "title": "Duke Nukem 3D: Atomic Edition",
+      "group": "Duke Nukem 3D",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "WT",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-duke-nukem-3d-plutonium-pak",
+      "title": "Duke Nukem 3D: Plutonium Pak",
+      "group": "Duke Nukem 3D",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-duke-zone-ii",
+      "title": "Duke!ZONE II",
+      "group": "Duke Nukem 3D",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "1.3D",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-duke-nuclear-winter",
+      "title": "Duke: Nuclear Winter",
+      "group": "Duke Nukem 3D",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "earnest-evans-pc",
+      "title": "Earnest Evans",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "port-exhumed",
+      "title": "Exhumed",
+      "group": "Powerslave / Exhumed",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "feudal-bros-pc",
+      "title": "Feudal Bros.",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "port-final-doom-evilution",
+      "title": "Final Doom - Evilution",
+      "group": "Doom",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "id Anthology",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Unity",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-final-doom-the-plutonia-experiment",
+      "title": "Final Doom - The Plutonia Experiment",
+      "group": "Doom",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "id Anthology",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Unity",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "final-zone-pc",
+      "title": "Final Zone",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "gargoyles-remastered-pc",
+      "title": "Gargoyles Remastered",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "gimmick-special-edition",
+      "title": "Gimmick! Special Edition",
+      "group": "Sunsoft",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "glover-pc",
+      "title": "Glover",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "griffin-pc",
+      "title": "Griffin",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "port-heretic",
+      "title": "Heretic",
+      "group": "Heretic / Hexen",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.2",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-heretic-faith-renewed",
+      "title": "Heretic - Faith Renewed",
+      "group": "Heretic / Hexen",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-heretic-shadow-of-the-serpent-riders",
+      "title": "Heretic - Shadow of the Serpent Riders",
+      "group": "Heretic / Hexen",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "v1.3",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-hexen-beyond-heretic",
+      "title": "Hexen - Beyond Heretic",
+      "group": "Heretic / Hexen",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.1",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-hexen-deathkings-of-the-dark-citadel",
+      "title": "Hexen - Deathkings of the Dark Citadel",
+      "group": "Heretic / Hexen",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.1",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-hexen-vestiges-of-grandeur",
+      "title": "Hexen - Vestiges of Grandeur",
+      "group": "Heretic / Hexen",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "intellivision-collection",
+      "title": "Intellivision Collection of Classic Games",
+      "group": "Intellivision",
+      "platform": "PC",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "PC",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "iron-commando-pc",
+      "title": "Iron Commando",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "jaws-retro",
+      "title": "Jaws Retro Collection",
+      "group": "Other",
+      "platform": "Steam / Switch",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / Switch",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "jim-power-pc",
+      "title": "Jim Power",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "jurassic-park-classic",
+      "title": "Jurassic Park Classic Games Collection",
+      "group": "Other",
+      "platform": "Steam / Switch",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / Switch",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "justice-ninja-casey-pc",
+      "title": "Justice Ninja Casey",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "legend-pc",
+      "title": "Legend",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "marrons-day-pc",
+      "title": "Marron's Day",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "marvel-maximum-collection",
+      "title": "MARVEL MaXimum Collection",
+      "group": "Other",
+      "platform": "Steam / Switch",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / Switch",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-master-levels-for-doom-ii",
+      "title": "Master Levels for Doom II",
+      "group": "Doom",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "mediakite-releases-pc",
+      "title": "MediaKite releases",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "mega-man-battle-network-lc1",
+      "title": "Mega Man Battle Network Legacy Collection Vol. 1",
+      "group": "Capcom",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "mega-man-battle-network-lc2",
+      "title": "Mega Man Battle Network Legacy Collection Vol. 2",
+      "group": "Capcom",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "mega-man-legacy-collection",
+      "title": "Mega Man Legacy Collection",
+      "group": "Capcom",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "mega-man-x-legacy-collection",
+      "title": "Mega Man X Legacy Collection",
+      "group": "Capcom",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-nam",
+      "title": "NAM",
+      "group": "NAM / WWII GI",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "namco-museum-archives",
+      "title": "Namco Museum Archives Vol. 1 & 2",
+      "group": "Namco",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-napalm",
+      "title": "NAPALM",
+      "group": "NAM / WWII GI",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "nickelodeon-splat-pack",
+      "title": "Nickelodeon Splat Pack",
+      "group": "Other",
+      "platform": "Steam / Switch",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / Switch",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-platoon-leader",
+      "title": "Platoon Leader",
+      "group": "NAM / WWII GI",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-powerslave",
+      "title": "Powerslave",
+      "group": "Powerslave / Exhumed",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "psycho-dream-pc",
+      "title": "Psycho Dream",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "port-quake",
+      "title": "Quake",
+      "group": "Quake",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "v1.01",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.06",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "2021 re-release",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-quake-ii",
+      "title": "Quake II",
+      "group": "Quake II",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-quake-iii-arena",
+      "title": "Quake III Arena",
+      "group": "Quake III Arena",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-quake-mission-pack-1-scourge-of-armagon",
+      "title": "Quake Mission Pack 1: Scourge of Armagon",
+      "group": "Quake",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "2021 re-release",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-quake-mission-pack-2-dissolution-of-eternity",
+      "title": "Quake Mission Pack 2: Dissolution of Eternity",
+      "group": "Quake",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "2021 re-release",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-quake-mission-pack-3-dimension-of-the-past",
+      "title": "Quake Mission Pack 3: Dimension of the Past",
+      "group": "Quake",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "2021 re-release",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-quake-mission-pack-4-dimension-of-the-machine",
+      "title": "Quake Mission Pack 4: Dimension of the Machine",
+      "group": "Quake",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "2021 re-release",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "rayman-anniversary",
+      "title": "Rayman 30th Anniversary Edition",
+      "group": "Ubisoft",
+      "platform": "Steam / consoles",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / consoles",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-redneck-rampage",
+      "title": "Redneck Rampage",
+      "group": "Redneck Rampage",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-redneck-rampage-rides-again",
+      "title": "Redneck Rampage Rides Again",
+      "group": "Redneck Rampage",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "rendering-ranger-r2-pc",
+      "title": "Rendering Ranger: R2",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "return-of-double-dragon-pc",
+      "title": "Return of Double Dragon",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "river-city-girls-zero-pc",
+      "title": "River City Girls Zero",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "route-16-turbo-pc",
+      "title": "Route-16 Turbo",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "rugrats-retro-rewind",
+      "title": "Rugrats: Retro Rewind Collection",
+      "group": "Other",
+      "platform": "Steam / Switch",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / Switch",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "scurge-hive-pc",
+      "title": "Scurge: Hive",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "sega-game-honpo-pc",
+      "title": "Sega Game Honpo",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "sega-genesis-classics-steam",
+      "title": "SEGA Mega Drive & Genesis Classics (Steam)",
+      "group": "SEGA",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-shadow-warrior",
+      "title": "Shadow Warrior",
+      "group": "Shadow Warrior",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Europe",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "UK",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Censored",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-shadow-warrior-twin-dragon",
+      "title": "Shadow Warrior: Twin Dragon",
+      "group": "Shadow Warrior",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-shadow-warrior-wanton-destruction",
+      "title": "Shadow Warrior: Wanton Destruction",
+      "group": "Shadow Warrior",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-sigil",
+      "title": "SIGIL",
+      "group": "Doom",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-sigil-ii",
+      "title": "SIGIL II",
+      "group": "Doom",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "KEX",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "snow-bros-pc",
+      "title": "Snow Bros.",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "port-spear-of-destiny-mission-1-spear-of-destiny",
+      "title": "Spear of Destiny Mission 1 - Spear of Destiny",
+      "group": "Wolfenstein 3D / Spear of Destiny",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-spear-of-destiny-mission-2-return-to-danger",
+      "title": "Spear of Destiny Mission 2 - Return to Danger",
+      "group": "Wolfenstein 3D / Spear of Destiny",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-spear-of-destiny-mission-3-ultimate-challenge",
+      "title": "Spear of Destiny Mission 3 - Ultimate Challenge",
+      "group": "Wolfenstein 3D / Spear of Destiny",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-strife",
+      "title": "Strife",
+      "group": "Strife",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.2",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-strife-veteran-edition",
+      "title": "Strife - Veteran Edition",
+      "group": "Strife",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.1",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.2",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "sunsoft-is-back-pc",
+      "title": "Sunsoft Is Back!",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "super-3d-noahs-ark-pc",
+      "title": "Super 3D Noah's Ark",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "super-bomberman-collection",
+      "title": "Super Bomberman Collection",
+      "group": "Konami",
+      "platform": "Steam / Switch",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / Switch",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "tmnt-cowabunga",
+      "title": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "group": "Konami",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "disney-afternoon-collection",
+      "title": "The Disney Afternoon Collection",
+      "group": "Capcom",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "ren-and-stimpy",
+      "title": "The Ren & Stimpy Show: Classic Collection",
+      "group": "Other",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "top-racer-collection-pc",
+      "title": "Top Racer Collection",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "traysia-pc",
+      "title": "Traysia",
+      "group": null,
+      "platform": "PC",
+      "code": "generic",
+      "module_status": "generic",
+      "tested": "untested",
+      "since": null,
+      "releases": []
+    },
+    {
+      "id": "videopac-collection-1",
+      "title": "Videopac Collection 1",
+      "group": "Other",
+      "platform": "Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-wolfenstein-3d",
+      "title": "Wolfenstein 3D",
+      "group": "Wolfenstein 3D / Spear of Destiny",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "v1.1",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "v1.4",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "wonder-boy-dragons-trap",
+      "title": "Wonder Boy: The Dragon's Trap",
+      "group": "SEGA",
+      "platform": "Epic Games / Steam",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Epic Games / Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-wwii-gi",
+      "title": "WWII GI",
+      "group": "NAM / WWII GI",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "zombies-ate-my-neighbors",
+      "title": "Zombies Ate My Neighbors and Ghoul Patrol",
+      "group": "Konami",
+      "platform": "Steam / GOG",
+      "code": "module",
+      "module_status": "untested",
+      "tested": "untested",
+      "since": "v0.0.1",
+      "releases": [
+        {
+          "label": "Steam / GOG",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    }
+  ]
+}

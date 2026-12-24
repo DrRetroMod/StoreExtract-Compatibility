@@ -1,0 +1,23 @@
+{
+  "id": "blizzard-arcade-collection",
+  "notes": "",
+  "title": "Blizzard Arcade Collection",
+  "group": "Blizzard",
+  "platform": "Battle.net",
+  "code": {
+    "status": "untested",
+    "module": "blizzard-arcade-collection.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Battle.net",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 12,
+      "expected_bios": 0
+    }
+  ]
+}

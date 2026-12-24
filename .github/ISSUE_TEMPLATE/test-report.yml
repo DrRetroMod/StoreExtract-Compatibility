@@ -1,0 +1,47 @@
+name: Test report
+description: Tell us how StoreExtract did on a game you own.
+title: "[Test] "
+labels: ["test report"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game / collection
+      placeholder: Castlevania Anniversary Collection, or Doom II
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: Release
+      description: Store and edition or version (for port data, the release shown by StoreExtract).
+      placeholder: Steam, or Doom II (KEX)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: StoreExtract version
+      placeholder: 0.0.4
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Verified (everything expected came out, matching the database or table)
+        - Partial (some came out)
+        - Broken (nothing came out, or it errored)
+    validations:
+      required: true
+  - type: input
+    id: found
+    attributes:
+      label: Found / expected
+      placeholder: 18/18, or 3/3 files
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Missing games, unverified files, errors. Never attach ROMs, keys or game files.

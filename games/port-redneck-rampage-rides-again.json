@@ -1,0 +1,27 @@
+{
+  "id": "port-redneck-rampage-rides-again",
+  "notes": "",
+  "title": "Redneck Rampage Rides Again",
+  "group": "Redneck Rampage",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Raze",
+      "Rednukem"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "port-doom-ii-no-rest-for-the-living",
+  "notes": "",
+  "title": "Doom II - No Rest for the Living",
+  "group": "Doom",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Chocolate Doom",
+      "Crispy Doom",
+      "DSDA-Doom",
+      "Eternity Engine",
+      "GZDoom",
+      "Nugget Doom",
+      "UZDoom",
+      "Woof!"
+    ]
+  },
+  "releases": [
+    {
+      "label": "BFG Edition",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "KEX",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    },
+    {
+      "label": "Unity",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    },
+    {
+      "label": "Unity, Update - September 3",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    },
+    {
+      "label": "Unity (Update - September 3)",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    }
+  ]
+}

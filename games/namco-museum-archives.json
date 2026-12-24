@@ -1,0 +1,23 @@
+{
+  "id": "namco-museum-archives",
+  "notes": "",
+  "title": "Namco Museum Archives Vol. 1 & 2",
+  "group": "Namco",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "namco-museum-archives.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 0,
+      "expected_bios": 0
+    }
+  ]
+}

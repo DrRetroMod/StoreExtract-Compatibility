@@ -1,0 +1,32 @@
+{
+  "id": "ngpc-selection-1",
+  "notes": "",
+  "title": "NEOGEO POCKET COLOR SELECTION Vol. 1",
+  "group": "SNK",
+  "platform": "Steam",
+  "code": {
+    "status": "supported",
+    "module": "ngpc-selection-1.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "verified",
+      "reports": [
+        {
+          "date": "2026-12-18",
+          "romextract": "v0.0.5",
+          "result": "verified",
+          "tester": "DrRetroMod",
+          "found": "12/12 + 2 BIOS",
+          "notes": ""
+        }
+      ],
+      "expected_roms": 12,
+      "expected_bios": 2
+    }
+  ]
+}

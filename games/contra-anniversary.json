@@ -1,0 +1,23 @@
+{
+  "id": "contra-anniversary",
+  "notes": "",
+  "title": "Contra Anniversary Collection",
+  "group": "Konami",
+  "platform": "Steam / GOG",
+  "code": {
+    "status": "untested",
+    "module": "contra-anniversary.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / GOG",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 15,
+      "expected_bios": 0
+    }
+  ]
+}

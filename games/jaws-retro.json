@@ -1,0 +1,23 @@
+{
+  "id": "jaws-retro",
+  "notes": "",
+  "title": "Jaws Retro Collection",
+  "group": "Other",
+  "platform": "Steam / Switch",
+  "code": {
+    "status": "untested",
+    "module": "jaws-retro.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / Switch",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    }
+  ]
+}

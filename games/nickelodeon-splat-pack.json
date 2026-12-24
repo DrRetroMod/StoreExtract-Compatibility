@@ -1,0 +1,23 @@
+{
+  "id": "nickelodeon-splat-pack",
+  "notes": "",
+  "title": "Nickelodeon Splat Pack",
+  "group": "Other",
+  "platform": "Steam / Switch",
+  "code": {
+    "status": "untested",
+    "module": "nickelodeon-splat-pack.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / Switch",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 3,
+      "expected_bios": 0
+    }
+  ]
+}

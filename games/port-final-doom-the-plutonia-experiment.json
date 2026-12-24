@@ -1,0 +1,57 @@
+{
+  "id": "port-final-doom-the-plutonia-experiment",
+  "notes": "",
+  "title": "Final Doom - The Plutonia Experiment",
+  "group": "Doom",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Chocolate Doom",
+      "Crispy Doom",
+      "DSDA-Doom",
+      "Eternity Engine",
+      "GZDoom",
+      "Nugget Doom",
+      "UZDoom",
+      "Woof!"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "id Anthology",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "KEX",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "Unity",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

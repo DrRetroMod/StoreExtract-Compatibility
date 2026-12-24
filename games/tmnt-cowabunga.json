@@ -1,0 +1,24 @@
+{
+  "id": "tmnt-cowabunga",
+  "notes": "",
+  "title": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+  "group": "Konami",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "tmnt-cowabunga.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 20,
+      "expected_bios": 0,
+      "notes": "A 0.0.10 scan was stopped early, before any result. Needs a full scan."
+    }
+  ]
+}

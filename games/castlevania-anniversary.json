@@ -1,0 +1,23 @@
+{
+  "id": "castlevania-anniversary",
+  "notes": "",
+  "title": "Castlevania Anniversary Collection",
+  "group": "Konami",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "castlevania-anniversary.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 15,
+      "expected_bios": 0
+    }
+  ]
+}

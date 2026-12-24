@@ -1,0 +1,23 @@
+{
+  "id": "videopac-collection-1",
+  "notes": "",
+  "title": "Videopac Collection 1",
+  "group": "Other",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "videopac-collection-1.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 10,
+      "expected_bios": 1
+    }
+  ]
+}

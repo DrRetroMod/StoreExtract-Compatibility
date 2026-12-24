@@ -1,0 +1,13 @@
+{
+  "id": "atari-game-vault-pc",
+  "title": "Atari Game Vault",
+  "platform": "PC",
+  "notes": "",
+  "code": {
+    "status": "generic",
+    "module": null,
+    "since": null,
+    "needs": []
+  },
+  "releases": []
+}

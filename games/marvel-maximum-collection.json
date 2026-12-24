@@ -1,0 +1,23 @@
+{
+  "id": "marvel-maximum-collection",
+  "notes": "",
+  "title": "MARVEL MaXimum Collection",
+  "group": "Other",
+  "platform": "Steam / Switch",
+  "code": {
+    "status": "untested",
+    "module": "marvel-maximum-collection.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / Switch",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 7,
+      "expected_bios": 0
+    }
+  ]
+}

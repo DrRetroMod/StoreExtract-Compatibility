@@ -1,0 +1,23 @@
+{
+  "id": "saga-collection",
+  "notes": "",
+  "title": "COLLECTION of SaGa FINAL FANTASY LEGEND",
+  "group": "Square Enix",
+  "platform": "Steam / Switch",
+  "code": {
+    "status": "untested",
+    "module": "saga-collection.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / Switch",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 6,
+      "expected_bios": 0
+    }
+  ]
+}

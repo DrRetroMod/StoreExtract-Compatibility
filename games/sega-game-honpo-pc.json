@@ -1,0 +1,13 @@
+{
+  "id": "sega-game-honpo-pc",
+  "title": "Sega Game Honpo",
+  "platform": "PC",
+  "notes": "",
+  "code": {
+    "status": "generic",
+    "module": null,
+    "since": null,
+    "needs": []
+  },
+  "releases": []
+}

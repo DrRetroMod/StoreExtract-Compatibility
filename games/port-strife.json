@@ -1,0 +1,37 @@
+{
+  "id": "port-strife",
+  "notes": "",
+  "title": "Strife",
+  "group": "Strife",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Chocolate Strife",
+      "GZDoom",
+      "Rogue Engine",
+      "UZDoom"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    },
+    {
+      "label": "v1.2",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    }
+  ]
+}

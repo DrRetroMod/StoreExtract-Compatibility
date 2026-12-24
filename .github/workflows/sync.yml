@@ -1,0 +1,55 @@
+name: Sync with StoreExtract
+
+# Rebuilds the tables and compatibility.json from StoreExtract's modules and
+# source port table. Runs every 6 hours, when StoreExtract publishes a release
+# (if it sends a dispatch, see its update-compatibility workflow), and by hand.
+# StoreExtract is public, so no token is needed to read it.
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  repository_dispatch:
+    types: [storeextract-updated]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the tracker
+        uses: actions/checkout@v4
+        with:
+          path: StoreExtract-Compatibility
+
+      - name: Check out StoreExtract (full history and tags, for "Since")
+        uses: actions/checkout@v4
+        with:
+          repository: DrRetroMod/StoreExtract
+          fetch-depth: 0
+          path: StoreExtract
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild
+        working-directory: StoreExtract-Compatibility
+        run: python3 tools/build.py --storeextract ../StoreExtract
+
+      - name: Commit and push if anything changed
+        working-directory: StoreExtract-Compatibility
+        run: |
+          git config user.name "DrRetroMod"
+          git config user.email "240577296+DrRetroMod@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Tracker already up to date"; exit 0; fi
+          v=$(cat games/.synced)
+          git commit -m "Synced with StoreExtract $v"
+          git push

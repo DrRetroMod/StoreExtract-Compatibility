@@ -1,0 +1,43 @@
+{
+  "id": "disney-classic-games",
+  "notes": "",
+  "title": "Disney Classic Games Collection (incl. Jungle Book DLC)",
+  "group": "Disney",
+  "platform": "Nintendo Switch (also Steam/GOG)",
+  "code": {
+    "status": "supported",
+    "module": "disney-classic-games.json",
+    "since": "v0.0.1",
+    "needs": [
+      "Switch: your prod.keys (found automatically in Ryujinx/yuzu folders) and the ticket inside the NSP or title.keys."
+    ]
+  },
+  "releases": [
+    {
+      "label": "Nintendo Switch",
+      "ids": [],
+      "result": "partial",
+      "reports": [
+        {
+          "date": "2026-12-18",
+          "romextract": "v0.0.5",
+          "result": "partial",
+          "tester": "DrRetroMod",
+          "found": "10/11",
+          "notes": "Scanned from an XCI. One expected game was missing; 4 files came out unverified."
+        }
+      ],
+      "expected_roms": 11,
+      "expected_bios": 0
+    },
+    {
+      "label": "Steam / GOG",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "notes": "",
+      "expected_roms": 11,
+      "expected_bios": 0
+    }
+  ]
+}

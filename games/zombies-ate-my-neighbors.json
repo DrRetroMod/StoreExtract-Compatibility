@@ -1,0 +1,23 @@
+{
+  "id": "zombies-ate-my-neighbors",
+  "notes": "",
+  "title": "Zombies Ate My Neighbors and Ghoul Patrol",
+  "group": "Konami",
+  "platform": "Steam / GOG",
+  "code": {
+    "status": "untested",
+    "module": "zombies-ate-my-neighbors.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam / GOG",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    }
+  ]
+}

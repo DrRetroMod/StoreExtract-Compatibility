@@ -1,0 +1,13 @@
+{
+  "id": "dino-land-pc",
+  "title": "Dino Land",
+  "platform": "PC",
+  "notes": "Most releases like this ship the ROM as a plain file.",
+  "code": {
+    "status": "generic",
+    "module": null,
+    "since": null,
+    "needs": []
+  },
+  "releases": []
+}

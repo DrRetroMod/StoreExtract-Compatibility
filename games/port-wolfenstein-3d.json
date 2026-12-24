@@ -1,0 +1,35 @@
+{
+  "id": "port-wolfenstein-3d",
+  "notes": "",
+  "title": "Wolfenstein 3D",
+  "group": "Wolfenstein 3D / Spear of Destiny",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "ECWolf",
+      "Wolf4SDL"
+    ]
+  },
+  "releases": [
+    {
+      "label": "v1.1",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    },
+    {
+      "label": "v1.4",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "atari-vault",
+  "notes": "",
+  "title": "Atari Vault",
+  "group": "Atari",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "atari-vault.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 111,
+      "expected_bios": 1
+    }
+  ]
+}

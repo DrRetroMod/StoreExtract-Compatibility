@@ -1,0 +1,23 @@
+{
+  "id": "bubsy-two-fur",
+  "notes": "",
+  "title": "Bubsy Two-Fur",
+  "group": "Atari",
+  "platform": "Steam",
+  "code": {
+    "status": "untested",
+    "module": "bubsy-two-fur.json",
+    "since": "v0.0.1",
+    "needs": []
+  },
+  "releases": [
+    {
+      "label": "Steam",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 2,
+      "expected_bios": 0
+    }
+  ]
+}
