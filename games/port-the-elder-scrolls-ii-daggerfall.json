@@ -1,0 +1,26 @@
+{
+  "id": "port-the-elder-scrolls-ii-daggerfall",
+  "notes": "",
+  "title": "The Elder Scrolls II: Daggerfall",
+  "group": "The Elder Scrolls",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Daggerfall Unity"
+    ]
+  },
+  "releases": [
+    {
+      "label": "GOG 1.07",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1564,
+      "expected_bios": 0
+    }
+  ]
+}

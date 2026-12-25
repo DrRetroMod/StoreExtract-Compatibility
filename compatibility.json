@@ -1,10 +1,10 @@
 {
-  "storeextract": "v0.0.6",
+  "storeextract": "v0.0.18",
   "counts": {
-    "games": 125,
+    "games": 142,
     "code": {
       "module": 37,
-      "ports": 55,
+      "ports": 72,
       "partial": 0,
       "generic": 32,
       "needs-work": 0,
@@ -15,7 +15,7 @@
       "verified": 5,
       "partial": 1,
       "broken": 0,
-      "untested": 118
+      "untested": 135
     }
   },
   "games": [
@@ -619,6 +619,44 @@
       ]
     },
     {
+      "id": "port-doom-3",
+      "title": "Doom 3",
+      "group": "Doom 3",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "GOG 1.3.1",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-doom-3-bfg-edition",
+      "title": "Doom 3: BFG Edition",
+      "group": "Doom 3",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "GOG 1.14",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
       "id": "doom-64",
       "title": "DOOM 64",
       "group": "id Software",
@@ -649,6 +687,13 @@
       "releases": [
         {
           "label": "2020",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        },
+        {
+          "label": "Epic update",
           "ids": [],
           "result": "untested",
           "found": null,
@@ -1053,6 +1098,44 @@
       ]
     },
     {
+      "id": "port-fallout",
+      "title": "Fallout",
+      "group": "Fallout",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "GOG 1.2",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-fallout-2",
+      "title": "Fallout 2",
+      "group": "Fallout",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "GOG 1.02",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
       "id": "feudal-bros-pc",
       "title": "Feudal Bros.",
       "group": null,
@@ -1205,6 +1288,63 @@
       "tested": "untested",
       "since": null,
       "releases": []
+    },
+    {
+      "id": "port-half-life",
+      "title": "Half-Life",
+      "group": "Half-Life",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-half-life-blue-shift",
+      "title": "Half-Life: Blue Shift",
+      "group": "Half-Life",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-half-life-opposing-force",
+      "title": "Half-Life: Opposing Force",
+      "group": "Half-Life",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
     },
     {
       "id": "port-heretic",
@@ -1599,6 +1739,25 @@
       "releases": [
         {
           "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-morrowind",
+      "title": "Morrowind",
+      "group": "The Elder Scrolls",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "GOTY (GOG)",
           "ids": [],
           "result": "untested",
           "found": null,
@@ -2271,6 +2430,44 @@
       ]
     },
     {
+      "id": "port-star-wars-jedi-knight-dark-forces-ii",
+      "title": "Star Wars Jedi Knight: Dark Forces II",
+      "group": "Jedi Knight",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "GOG 1.01",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-star-wars-jedi-knight-mysteries-of-the-sith",
+      "title": "Star Wars Jedi Knight: Mysteries of the Sith",
+      "group": "Jedi Knight",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "GOG 1.0",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
       "id": "port-strife",
       "title": "Strife",
       "group": "Strife",
@@ -2371,6 +2568,25 @@
       ]
     },
     {
+      "id": "port-team-fortress-classic",
+      "title": "Team Fortress Classic",
+      "group": "Half-Life",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Original",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
       "id": "tmnt-cowabunga",
       "title": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
       "group": "Konami",
@@ -2409,6 +2625,44 @@
       ]
     },
     {
+      "id": "port-the-elder-scrolls-ii-daggerfall",
+      "title": "The Elder Scrolls II: Daggerfall",
+      "group": "The Elder Scrolls",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "GOG 1.07",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-the-elder-scrolls-arena",
+      "title": "The Elder Scrolls: Arena",
+      "group": "The Elder Scrolls",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "GOG 1.07",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
       "id": "ren-and-stimpy",
       "title": "The Ren & Stimpy Show: Classic Collection",
       "group": "Other",
@@ -2420,6 +2674,63 @@
       "releases": [
         {
           "label": "Steam",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-tomb-raider-i",
+      "title": "Tomb Raider I",
+      "group": "Tomb Raider",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Remastered (GOG 1.1.2a)",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-tomb-raider-ii",
+      "title": "Tomb Raider II",
+      "group": "Tomb Raider",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Remastered (GOG 1.1.2a)",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
+    },
+    {
+      "id": "port-tomb-raider-iii",
+      "title": "Tomb Raider III",
+      "group": "Tomb Raider",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "Remastered (GOG 1.1.2a)",
           "ids": [],
           "result": "untested",
           "found": null,
@@ -2448,6 +2759,25 @@
       "tested": "untested",
       "since": null,
       "releases": []
+    },
+    {
+      "id": "port-undertale",
+      "title": "Undertale",
+      "group": "Undertale",
+      "platform": "Steam / GOG / Epic (source port data)",
+      "code": "ports",
+      "module_status": "ports",
+      "tested": "untested",
+      "since": "v0.0.4",
+      "releases": [
+        {
+          "label": "1.08 (GOG)",
+          "ids": [],
+          "result": "untested",
+          "found": null,
+          "last_tested": null
+        }
+      ]
     },
     {
       "id": "videopac-collection-1",

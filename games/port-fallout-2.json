@@ -1,0 +1,26 @@
+{
+  "id": "port-fallout-2",
+  "notes": "",
+  "title": "Fallout 2",
+  "group": "Fallout",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Fallout 2 CE"
+    ]
+  },
+  "releases": [
+    {
+      "label": "GOG 1.02",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 5,
+      "expected_bios": 0
+    }
+  ]
+}

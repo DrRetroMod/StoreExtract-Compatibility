@@ -1,0 +1,26 @@
+{
+  "id": "port-star-wars-jedi-knight-dark-forces-ii",
+  "notes": "",
+  "title": "Star Wars Jedi Knight: Dark Forces II",
+  "group": "Jedi Knight",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "OpenJKDF2"
+    ]
+  },
+  "releases": [
+    {
+      "label": "GOG 1.01",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 49,
+      "expected_bios": 0
+    }
+  ]
+}

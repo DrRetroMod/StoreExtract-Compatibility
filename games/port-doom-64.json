@@ -22,6 +22,14 @@
       "reports": [],
       "expected_roms": 1,
       "expected_bios": 0
+    },
+    {
+      "label": "Epic update",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
     }
   ]
 }

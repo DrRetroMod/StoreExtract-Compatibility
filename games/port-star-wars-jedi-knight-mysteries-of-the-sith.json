@@ -1,0 +1,26 @@
+{
+  "id": "port-star-wars-jedi-knight-mysteries-of-the-sith",
+  "notes": "",
+  "title": "Star Wars Jedi Knight: Mysteries of the Sith",
+  "group": "Jedi Knight",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "OpenJKDF2"
+    ]
+  },
+  "releases": [
+    {
+      "label": "GOG 1.0",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 45,
+      "expected_bios": 0
+    }
+  ]
+}

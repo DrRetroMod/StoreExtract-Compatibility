@@ -1,0 +1,26 @@
+{
+  "id": "port-half-life-opposing-force",
+  "notes": "",
+  "title": "Half-Life: Opposing Force",
+  "group": "Half-Life",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Xash3D-FWGS"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Original",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 0,
+      "expected_bios": 0
+    }
+  ]
+}

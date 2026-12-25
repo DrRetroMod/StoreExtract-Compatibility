@@ -1,0 +1,27 @@
+{
+  "id": "port-undertale",
+  "notes": "",
+  "title": "Undertale",
+  "group": "Undertale",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "Butterscotch",
+      "UndertaleNDS"
+    ]
+  },
+  "releases": [
+    {
+      "label": "1.08 (GOG)",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 1,
+      "expected_bios": 0
+    }
+  ]
+}

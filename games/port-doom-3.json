@@ -1,0 +1,26 @@
+{
+  "id": "port-doom-3",
+  "notes": "",
+  "title": "Doom 3",
+  "group": "Doom 3",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "dhewm3"
+    ]
+  },
+  "releases": [
+    {
+      "label": "GOG 1.3.1",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 26,
+      "expected_bios": 0
+    }
+  ]
+}

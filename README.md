@@ -4,13 +4,13 @@ Tracks which games [StoreExtract](https://github.com/DrRetroMod/StoreExtract) ca
 
 ## Progress
 
-Up to date with **StoreExtract 0.0.6**. Tracking **125 games**.
+Up to date with **StoreExtract 0.0.18**. Tracking **142 games**.
 
 | | | | |
 |---|---|---:|---:|
-| **Has a module or port data** | `███████████████░░░░░` | 92 of 124 | 74% |
-| **Tested on a real copy** | `█░░░░░░░░░░░░░░░░░░░` | 6 of 92 | 7% |
-| **Releases tested** (regions and revisions) | `█░░░░░░░░░░░░░░░░░░░` | 6 of 151 | 4% |
+| **Has a module or port data** | `███████████████░░░░░` | 109 of 141 | 77% |
+| **Tested on a real copy** | `█░░░░░░░░░░░░░░░░░░░` | 6 of 109 | 6% |
+| **Releases tested** (regions and revisions) | `█░░░░░░░░░░░░░░░░░░░` | 6 of 169 | 4% |
 
 
 ## What the columns mean
@@ -108,7 +108,9 @@ The original data files that source ports need (IWADs, GRPs, PAKs...), found in 
 | [Descent II](games/port-descent-ii.json) | DXX-Rebirth (D2X) | ⬜ Not yet | — | — | ⬜ v1.2 (GOG) · Vertigo Series · Extra missions · Movies | 0.0.4 |
 | [Doom](games/port-doom.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ v1.1 · v1.2 · v1.666 · v1.8 · v1.9 · KEX | 0.0.4 |
 | [Doom - Legacy of Rust](games/port-doom-legacy-of-rust.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
-| [Doom 64](games/port-doom-64.json) | Doom64EX+, GZDoom | ⬜ Not yet | — | — | ⬜ 2020 | 0.0.4 |
+| [Doom 3](games/port-doom-3.json) | dhewm3 | ⬜ Not yet | — | — | ⬜ GOG 1.3.1 | 0.0.4 |
+| [Doom 3: BFG Edition](games/port-doom-3-bfg-edition.json) | RBDoom3BFG | ⬜ Not yet | — | — | ⬜ GOG 1.14 | 0.0.4 |
+| [Doom 64](games/port-doom-64.json) | Doom64EX+, GZDoom | ⬜ Not yet | — | — | ⬜ 2020 · Epic update | 0.0.4 |
 | [Doom II - Hell on Earth](games/port-doom-ii-hell-on-earth.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Bethesda.net · BFG Edition · KEX · Unity · Unity, Update - September 3 · v1.666 · v1.666, German · v1.7 · v1.7a · v1.8 · v1.8, French · v1.9 · Unity (Update - September 3) · v1.666 (German) · v1.8 (French) | 0.0.4 |
 | [Doom II - No Rest for the Living](games/port-doom-ii-no-rest-for-the-living.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ BFG Edition · KEX · Unity · Unity, Update - September 3 · Unity (Update - September 3) | 0.0.4 |
 | [Duke Caribbean: Life's a Beach](games/port-duke-caribbean-life-s-a-beach.json) | EDuke32, Raze | ⬜ Not yet | — | — | ⬜ 1.3 · Original | 0.0.4 |
@@ -120,8 +122,13 @@ The original data files that source ports need (IWADs, GRPs, PAKs...), found in 
 | [Duke: Nuclear Winter](games/port-duke-nuclear-winter.json) | EDuke32, Raze | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Exhumed](games/port-exhumed.json) | PCExhumed, Raze | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Extreme Rise of the Triad](games/port-extreme-rise-of-the-triad.json) | Taradino, rottexpr | ⬜ Not yet | — | — | ⬜ Expansion | 0.0.4 |
+| [Fallout](games/port-fallout.json) | Fallout CE | ⬜ Not yet | — | — | ⬜ GOG 1.2 | 0.0.4 |
+| [Fallout 2](games/port-fallout-2.json) | Fallout 2 CE | ⬜ Not yet | — | — | ⬜ GOG 1.02 | 0.0.4 |
 | [Final Doom - Evilution](games/port-final-doom-evilution.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original · id Anthology · KEX · Unity | 0.0.4 |
 | [Final Doom - The Plutonia Experiment](games/port-final-doom-the-plutonia-experiment.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original · id Anthology · KEX · Unity | 0.0.4 |
+| [Half-Life](games/port-half-life.json) | Xash3D-FWGS | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
+| [Half-Life: Blue Shift](games/port-half-life-blue-shift.json) | Xash3D-FWGS | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
+| [Half-Life: Opposing Force](games/port-half-life-opposing-force.json) | Xash3D-FWGS | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Heretic](games/port-heretic.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original · v1.2 · KEX | 0.0.4 |
 | [Heretic - Faith Renewed](games/port-heretic-faith-renewed.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Heretic - Shadow of the Serpent Riders](games/port-heretic-shadow-of-the-serpent-riders.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ v1.3 | 0.0.4 |
@@ -129,6 +136,7 @@ The original data files that source ports need (IWADs, GRPs, PAKs...), found in 
 | [Hexen - Deathkings of the Dark Citadel](games/port-hexen-deathkings-of-the-dark-citadel.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original · v1.1 · KEX | 0.0.4 |
 | [Hexen - Vestiges of Grandeur](games/port-hexen-vestiges-of-grandeur.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Master Levels for Doom II](games/port-master-levels-for-doom-ii.json) | Chocolate Doom, Crispy Doom, DSDA-Doom, Eternity Engine | ⬜ Not yet | — | — | ⬜ Original · KEX | 0.0.4 |
+| [Morrowind](games/port-morrowind.json) | OpenMW | ⬜ Not yet | — | — | ⬜ GOTY (GOG) | 0.0.4 |
 | [NAM](games/port-nam.json) | EDuke32, Raze, Rednukem | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [NAPALM](games/port-napalm.json) | EDuke32, Raze, Rednukem | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Platoon Leader](games/port-platoon-leader.json) | EDuke32, Raze, Rednukem | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
@@ -151,8 +159,17 @@ The original data files that source ports need (IWADs, GRPs, PAKs...), found in 
 | [Spear of Destiny Mission 1 - Spear of Destiny](games/port-spear-of-destiny-mission-1-spear-of-destiny.json) | ECWolf, Wolf4SDL | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Spear of Destiny Mission 2 - Return to Danger](games/port-spear-of-destiny-mission-2-return-to-danger.json) | ECWolf, Wolf4SDL | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 | [Spear of Destiny Mission 3 - Ultimate Challenge](games/port-spear-of-destiny-mission-3-ultimate-challenge.json) | ECWolf, Wolf4SDL | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
+| [Star Wars Jedi Knight: Dark Forces II](games/port-star-wars-jedi-knight-dark-forces-ii.json) | OpenJKDF2 | ⬜ Not yet | — | — | ⬜ GOG 1.01 | 0.0.4 |
+| [Star Wars Jedi Knight: Mysteries of the Sith](games/port-star-wars-jedi-knight-mysteries-of-the-sith.json) | OpenJKDF2 | ⬜ Not yet | — | — | ⬜ GOG 1.0 | 0.0.4 |
 | [Strife](games/port-strife.json) | Chocolate Strife, GZDoom, Rogue Engine, UZDoom | ⬜ Not yet | — | — | ⬜ Original · v1.2 | 0.0.4 |
 | [Strife - Veteran Edition](games/port-strife-veteran-edition.json) | Chocolate Strife, GZDoom, Rogue Engine, UZDoom | ⬜ Not yet | — | — | ⬜ Original · v1.1 · v1.2 | 0.0.4 |
+| [Team Fortress Classic](games/port-team-fortress-classic.json) | Xash3D-FWGS | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
+| [The Elder Scrolls II: Daggerfall](games/port-the-elder-scrolls-ii-daggerfall.json) | Daggerfall Unity | ⬜ Not yet | — | — | ⬜ GOG 1.07 | 0.0.4 |
+| [The Elder Scrolls: Arena](games/port-the-elder-scrolls-arena.json) | OpenTESArena | ⬜ Not yet | — | — | ⬜ GOG 1.07 | 0.0.4 |
+| [Tomb Raider I](games/port-tomb-raider-i.json) | OpenLara | ⬜ Not yet | — | — | ⬜ Remastered (GOG 1.1.2a) | 0.0.4 |
+| [Tomb Raider II](games/port-tomb-raider-ii.json) | OpenLara | ⬜ Not yet | — | — | ⬜ Remastered (GOG 1.1.2a) | 0.0.4 |
+| [Tomb Raider III](games/port-tomb-raider-iii.json) | OpenLara | ⬜ Not yet | — | — | ⬜ Remastered (GOG 1.1.2a) | 0.0.4 |
+| [Undertale](games/port-undertale.json) | Butterscotch, UndertaleNDS | ⬜ Not yet | — | — | ⬜ 1.08 (GOG) | 0.0.4 |
 | [Wolfenstein 3D](games/port-wolfenstein-3d.json) | ECWolf, Wolf4SDL | ⬜ Not yet | — | — | ⬜ v1.1 · v1.4 | 0.0.4 |
 | [WWII GI](games/port-wwii-gi.json) | EDuke32, Raze, Rednukem | ⬜ Not yet | — | — | ⬜ Original | 0.0.4 |
 

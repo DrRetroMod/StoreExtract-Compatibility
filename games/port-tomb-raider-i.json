@@ -1,0 +1,26 @@
+{
+  "id": "port-tomb-raider-i",
+  "notes": "",
+  "title": "Tomb Raider I",
+  "group": "Tomb Raider",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "OpenLara"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Remastered (GOG 1.1.2a)",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 246,
+      "expected_bios": 0
+    }
+  ]
+}

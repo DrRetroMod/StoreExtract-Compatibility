@@ -1,0 +1,26 @@
+{
+  "id": "port-tomb-raider-ii",
+  "notes": "",
+  "title": "Tomb Raider II",
+  "group": "Tomb Raider",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "OpenLara"
+    ]
+  },
+  "releases": [
+    {
+      "label": "Remastered (GOG 1.1.2a)",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 217,
+      "expected_bios": 0
+    }
+  ]
+}

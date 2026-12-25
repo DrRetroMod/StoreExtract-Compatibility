@@ -1,0 +1,26 @@
+{
+  "id": "port-doom-3-bfg-edition",
+  "notes": "",
+  "title": "Doom 3: BFG Edition",
+  "group": "Doom 3",
+  "platform": "Steam / GOG / Epic (source port data)",
+  "code": {
+    "status": "ports",
+    "module": "ports.json",
+    "since": "v0.0.4",
+    "needs": [],
+    "works_with": [
+      "RBDoom3BFG"
+    ]
+  },
+  "releases": [
+    {
+      "label": "GOG 1.14",
+      "ids": [],
+      "result": "untested",
+      "reports": [],
+      "expected_roms": 394,
+      "expected_bios": 0
+    }
+  ]
+}
